@@ -1,33 +1,33 @@
 {
-  "updatedAt": "2026-12-04T11:38:02.491Z",
+  "updatedAt": "2026-12-05T04:38:13.983Z",
   "note": "예시 참고용 데이터. 자동 갱신됩니다.",
   "indices": {
     "dax": {
       "name": "DAX 40",
-      "price": "25,912.71",
-      "chgAbs": "+471.47",
-      "chgPct": "+1.85%",
+      "price": "25,917.05",
+      "chgAbs": "+475.81",
+      "chgPct": "+1.87%",
       "dir": "up"
     },
     "estoxx50": {
       "name": "유로 스톡스 50",
-      "price": "6,224.68",
-      "chgAbs": "+132.59",
-      "chgPct": "+2.18%",
+      "price": "6,201.54",
+      "chgAbs": "+109.45",
+      "chgPct": "+1.80%",
       "dir": "up"
     },
     "spx": {
       "name": "S&P 500",
-      "price": "7,405.98",
-      "chgAbs": "+223.20",
-      "chgPct": "+3.11%",
-      "dir": "up"
+      "price": "7,297.07",
+      "chgAbs": "-0.42",
+      "chgPct": "-0.01%",
+      "dir": "down"
     },
     "eurkrw": {
       "name": "EUR/KRW",
-      "price": "1,426.8",
-      "chgAbs": "+12.59",
-      "chgPct": "+0.89%",
+      "price": "1,426.4",
+      "chgAbs": "+12.19",
+      "chgPct": "+0.86%",
       "dir": "up"
     }
   }
