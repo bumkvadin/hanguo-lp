@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T03:17:52.818Z",
+  "updatedAt": "2026-12-26T03:15:38.713Z",
   "note": "예시 참고용 데이터. 자동 갱신됩니다.",
   "indices": {
     "dax": {
@@ -25,9 +25,9 @@
     },
     "eurkrw": {
       "name": "EUR/KRW",
-      "price": "1,425.8",
-      "chgAbs": "-7.67",
-      "chgPct": "-0.54%",
+      "price": "1,425.2",
+      "chgAbs": "-8.27",
+      "chgPct": "-0.58%",
       "dir": "down"
     }
   }
